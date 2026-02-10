@@ -1,5 +1,7 @@
 # 💫 About Me:
-<br>Career switcher from Internal Audit to Digital Marketing. Actively building hands-on projects in SEO, Local SEO, and Analytics. Focused on data-driven growth,<br>currently working on local seo project name granny's kitchen<br>
+<br>Career switcher from Internal Audit to Digital Marketing. Actively building hands-on projects in SEO, Local SEO, and Analytics. Focused on data-driven growth,<br>
+currently working on local SEO Project
+Project Name:- Granny's kitchen<br>
 
 
 ## 🌐 Socials:
