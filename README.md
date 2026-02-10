@@ -1,7 +1,7 @@
 # 💫 About Me:
 <br>Career switcher from Internal Audit to Digital Marketing. Actively building hands-on projects in SEO, Local SEO, and Analytics. Focused on data-driven growth,<br>
 <br><b>Currently working on local SEO Project</b><br>
-<br><b>**Project Name:** [Granny's Kitchen](https://share.google/nhXxYmu2NogNBCofz)
+<br><b>**Project Name:** [Granny's Kitchen](https://grannysfastfoodonline.lovable.app/)
 </b><br>
 
 
